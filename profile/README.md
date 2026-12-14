@@ -26,7 +26,7 @@
 | [`pill-link`](https://github.com/pill-tech/pill-link) | Zero-knowledge, end-to-end encrypted relay for self-hosted Pill hubs (X25519 + ChaCha20-Poly1305, Ed25519 origin-bound hub auth). A single Rust binary, a multi-arch container (`ghcr.io/pill-tech/pill-link`), and Cloudflare Workers + Durable Objects (`pill.link`). | MIT |
 | [`pill-router`](https://github.com/pill-tech/pill-router) | ACP-first AI subscription and API router with live all-model quota forecasting, smart banked-reset optimization, and a hosted MCP control plane, in a single Rust binary. | MIT |
 | [`pill-site`](https://github.com/pill-tech/pill-site) | The `pill.dev` website, first-party cookieless analytics Workers, and a self-hosted, zero-telemetry growth dashboard. | MIT |
-| [`homebrew-tap`](https://github.com/pill-tech/homebrew-tap) | Official Homebrew formulae for `pill.dev` tools (`pill-router`, `pill-link`). | — |
+| [`homebrew-tap`](https://github.com/pill-tech/homebrew-tap) | Official Homebrew formulae for Pill tools (`pill-router`, `pill-link`). | — |
 
 ## Quick install
 
@@ -38,7 +38,7 @@ brew install pill-tech/tap/pill-link
 ## Principles
 
 - **Self-hosted and local-first.** Your hub, your machines, your data.
-- **No client telemetry.** No third-party tracking in anything we ship.
+- **No software telemetry.** Zero analytics, crash reports, or third-party tracking in anything we ship; the `pill.dev` website uses first-party, cookieless aggregate counts only.
 - **Hostile-relay encryption.** Relays carry ciphertext they cannot read or forge.
 - **Verifiable releases.** `SHA256SUMS.txt` and GitHub build provenance where published.
 

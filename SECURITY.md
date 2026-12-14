@@ -1,8 +1,8 @@
 # Security Policy
 
-This is the default security policy for public repositories in the `pill-tech` organization. It
-applies to any repository that does not have a `SECURITY.md` of its own, such as `homebrew-tap` and
-new repositories.
+This is the default security policy for repositories in the `pill-tech` organization. It applies
+to any repository that does not have a `SECURITY.md` of its own, such as `homebrew-tap` and new
+repositories.
 
 ## Reporting a vulnerability
 
@@ -32,16 +32,19 @@ These repositories keep their own policies, with the threat model and invariants
 
 ## Supported versions
 
-Public `pill-tech` projects are pre-1.0. Security fixes ship on `main` and in the latest release,
-and in the `:latest` container image where one is published.
+Unless a repository's own policy says otherwise, security fixes ship on `main` and in the latest
+release (and in the `:latest` container image where one is published).
 
 ## Invariants across the organization
 
-- No client-side telemetry and no third-party tracking.
+- No telemetry in the software we ship: no analytics, crash reports, or usage data from apps,
+  hubs, relays, routers, or CLIs. No third-party tracking anywhere; the `pill.dev` website counts
+  visits with first-party, cookieless aggregates only.
 - Local-first, self-hosted defaults, with encrypted credential storage wherever secrets are managed.
 - Verifiable release artifacts: `SHA256SUMS.txt` and GitHub build provenance where published.
 
-A report showing that released code breaks one of these is in scope.
+Reports showing that released software sends undisclosed telemetry, breaks credential encryption,
+or fails release artifact verification are in scope.
 
 ## Out of scope
 
