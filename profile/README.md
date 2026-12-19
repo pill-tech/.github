@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://pill.dev">pill.dev</a>
+  <a href="https://pill.dev/github/org-readme">pill.dev</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/pill-tech/.github/blob/main/SECURITY.md">Security</a>
   &nbsp;·&nbsp;
