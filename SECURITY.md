@@ -26,6 +26,7 @@ fix the issue, and we coordinate disclosure with you once a fix ships.
 
 These repositories keep their own policies, with the threat model and invariants of each component:
 
+- [`pill-tech/home-sandbox`](https://github.com/pill-tech/home-sandbox/blob/main/SECURITY.md)
 - [`pill-tech/pill-link`](https://github.com/pill-tech/pill-link/blob/main/SECURITY.md)
 - [`pill-tech/pill-router`](https://github.com/pill-tech/pill-router/blob/main/SECURITY.md)
 - [`pill-tech/pill-site`](https://github.com/pill-tech/pill-site/blob/main/SECURITY.md)
