@@ -9,13 +9,16 @@
 <p align="center">
   <strong>Take the pill. Let go of control.</strong><br />
   An open-source, self-hosted AI workspace where every project is its own hive mind.<br />
-  Talk to the same project mind across a hundred threads at once on macOS and Linux.
+  Talk to the same project mind across a hundred threads at once on macOS and Linux,<br />
+  with companion apps for iPhone, iPad and Android.
 </p>
 
 <p align="center">
   <a href="https://pill.dev/github/org-readme"><strong>pill.dev</strong></a>
   &nbsp;|&nbsp;
   <a href="https://pill.dev/#download">Download</a>
+  &nbsp;|&nbsp;
+  <a href="https://pill.dev/dl/ios">App Store</a>
   &nbsp;|&nbsp;
   <a href="https://pill.dev/discord">Discord</a>
   &nbsp;|&nbsp;
